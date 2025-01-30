@@ -19,9 +19,11 @@ While as of now development is primarily focused on eastern armor as it needs so
   - Laser rangefinding indicators for T-series tanks
   - Fire readiness indicators for T-72s
   - Lock state indicator for MT-LB Strela
-  - ...and many more
+  - ...and much more
+
 - Global Mobilization-style optic modes
   - Night/thermal sights introduced as separate optics mode, with their own grid and properties modelled
+
 - Changes to vehicle's UI overlay contents, scaling and position
   - Removal of redundant or "cheaty" elements
   - Moving of elements that collide with scope grid or impact visibility
