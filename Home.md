@@ -30,3 +30,6 @@ While as of now development is primarily focused on eastern armor as it needs so
 
 ## Dependencies
 COUP has strong dependency on CUP (as it's also CWRs base mod), and soft dependency on CWR3.
+
+## Further reading
+Check out available vehicles and features on [Index page](https://github.com/lambdatiger/COUP/wiki/Index)
