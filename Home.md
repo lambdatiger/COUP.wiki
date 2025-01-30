@@ -18,6 +18,8 @@ This page is an index; it will list references to pages describing optics change
 
 ## Sighting units
 
-### Gunner
+### EAST
 
-### Commander
+#### Gunner
+
+#### Commander
