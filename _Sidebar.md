@@ -27,3 +27,8 @@ Optics
  - [Commander](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Optics-%E2%80%90-Commander)
  - [Gunner](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Optics-%E2%80%90-Gunner)
 
+## :hammer: Developer corner
+Ballistics
+  - [Projectile drop](https://github.com/lambdatiger/COUP/wiki/TECH-%E2%80%90-Ballistics-%E2%80%90-Projectile-Drop)
+  
+
