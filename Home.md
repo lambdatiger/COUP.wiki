@@ -12,10 +12,10 @@ This page is an index; it will list references to pages describing optics change
 
 | Name | Commander | Gunner |
 | ---- | --------- | ------ |
-| MT-LB | None | PP-61B | 
-| MT-LB (Strela) | None | 9Sh127 |
+| MT-LB | --- | PP-61B | 
+| MT-LB (Strela) | --- | 9Sh127 |
 | BRDM-2 | TPKU-2B | PP-61A |
-| BRDM-2 (Konkurs) | None | 9Sh119 |
+| BRDM-2 (Konkurs) | --- | 9Sh119 |
 | BTR-60PB | TPKU-2B | PP-61A | 
 | BTR-80 | TKN-3 | 1PZ-7 |
 | BTR-80A | TKN-3MB | 1PZ-9 (day), 1PN96 (night) | 
@@ -24,7 +24,8 @@ This page is an index; it will list references to pages describing optics change
 
 | Name | Commander | Gunner |
 | ---- | --------- | ------ |
-| BMP-1/BMP-1P | TKN-3 | 1PN22M1 |
+| BMP-1 | TKN-3 | 1PN22M1 |
+| BMP-1P | TKN-3 | 1PN22M1, 9Sh119 |
 | BMP-2 | TKN-3 | BPK-1-42 |
 
 #### Tanks
@@ -42,7 +43,7 @@ This page is an index; it will list references to pages describing optics change
 
 | Name | Commander | Gunner |
 | ---- | --------- | ------ |
-| ZSU-23-4 | TPKU-2 | AA Reticle (ZU-23) |
+| ZSU-23-4 | TPKU-2 | AA Reticle (ZSU-23), Ground Target Reticle? |
 
 #### Statics
 
