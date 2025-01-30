@@ -2,14 +2,14 @@
 
 ## EAST
 ### Vehicles
-#### APCs
-#### IFVs
-#### Tanks
-#### Support
-#### Static
+- APCs
+- IFVs
+- Tanks
+- Support
+- Static
 
 ### Optics
-#### Commander
-#### Gunner
+- Commander
+- Gunner
 
 ## WEST
