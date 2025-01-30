@@ -10,11 +10,47 @@ This page is an index; it will list references to pages describing optics change
 
 #### APCs
 
+| Name | Commander | Gunner |
+| ---- | --------- | ------ |
+| MT-LB | None | PP-61B | 
+| MT-LB (Strela) | None | 9Sh127 |
+| BRDM-2 | TPKU-2B | PP-61A |
+| BRDM-2 (Konkurs) | None | 9Sh119 |
+| BTR-60PB | TPKU-2B | PP-61A | 
+| BTR-80 | TKN-3 | 1PZ-7 |
+| BTR-80A | TKN-3MB | 1PZ-9 (day), 1PN96 (night) | 
+
 #### IFVs
+
+| Name | Commander | Gunner |
+| ---- | --------- | ------ |
+| BMP-1/BMP-1P | TKN-3 | 1PN22M1 |
+| BMP-2 | TKN-3 | BPK-1-42 |
 
 #### Tanks
 
+| Name | Commander | Gunner |
+| ---- | --------- | ------ |
+| PT-76 | TPKU-2 | TShK-66 | 
+| T-55/T-55A | TPKU-2B | TSh2B-32P, TPN-1-22-11 |
+| T-55AMV | TPKU-2B | TShS-32PVM |
+| T-64B/T-64BV | TKN-3V | 1G42 (day), TPN1-49-23 (night) |
+| T-72A | TKN-3 | 1A40 |
+| T-72B1 | TKN-3 | 1A40-1 |
+
+#### Support
+
+| Name | Commander | Gunner |
+| ---- | --------- | ------ |
+| ZSU-23-4 | TPKU-2 | AA Reticle (ZU-23) |
+
 #### Statics
+
+| Name | Optics |
+| ---- | ------ |
+| ZU-23 | AA Reticle (ZU-23) |
+| SPG-9 | PGOK-9 |
+| 9M113 Konkurs (AT-5) | 9Sh119 |
 
 ## Sighting units
 
