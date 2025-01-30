@@ -1,5 +1,5 @@
 ## :european_post_office: Root
-
+- [Home](https://github.com/lambdatiger/COUP/wiki)
 - [Index](https://github.com/lambdatiger/COUP/wiki/Index)
 
 ## :red_circle: East
@@ -17,13 +17,13 @@ Optics
 
 ## :large_blue_circle: West
 Vehicles
- - APCs
- - IFVs
- - Tanks
- - Support
- - Static
+ - [APCs](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Vehicles-%E2%80%90-APCs)
+ - [IFVs](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Vehicles-%E2%80%90-IFVs)
+ - [Tanks](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Vehicles-%E2%80%90-Tanks)
+ - [Support](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Vehicles-%E2%80%90-Support)
+ - [Static](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Vehicles-%E2%80%90-Static)
 
 Optics
- - Commander
- - Gunner
+ - [Commander](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Optics-%E2%80%90-Commander)
+ - [Gunner](https://github.com/lambdatiger/COUP/wiki/WEST-%E2%80%90-Optics-%E2%80%90-Gunner)
 
