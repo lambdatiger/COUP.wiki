@@ -54,5 +54,10 @@ This page is wiki-wide index; it will list references to pages describing optics
 ### EAST
 
 #### Commander
+- TPKU-2
+- TPKU-2B
+- TKN-3
+- TKN-3V
+- TKN-3MB
 
 #### Gunner
