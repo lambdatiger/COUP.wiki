@@ -1,4 +1,4 @@
-## Root
+## :european_post_office: Root
 
 [INDEX](https://github.com/lambdatiger/COUP/wiki/Index)
 
