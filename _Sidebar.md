@@ -1,3 +1,6 @@
+
+***
+
 [INDEX](https://github.com/lambdatiger/COUP/wiki/Index)
 
 
@@ -24,3 +27,6 @@
 :large_blue_circle: WEST - Optics
  - Commander
  - Gunner
+
+
+***
