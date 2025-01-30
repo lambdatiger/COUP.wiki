@@ -1,15 +1,15 @@
-# Home
+## Home
 
-# EAST
-## Vehicles
-### APCs
-### IFVs
-### Tanks
-### Support
-### Static
+## EAST
+### Vehicles
+#### APCs
+#### IFVs
+#### Tanks
+#### Support
+#### Static
 
-## Optics
-### Commander
-### Gunner
+### Optics
+#### Commander
+#### Gunner
 
-# WEST
+## WEST
