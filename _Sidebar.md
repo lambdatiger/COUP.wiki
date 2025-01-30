@@ -6,6 +6,7 @@
      - [Tanks](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-Tanks)
      - [Support](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-Support)
      - [Static](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-Static)
+
   - :eyeglasses: Optics
      - [Commander](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander)
      - [Gunner](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner)
@@ -17,6 +18,7 @@
      - Tanks
      - Support
      - Static
+
   - :eyeglasses: Optics
      - Commander
      - Gunner
