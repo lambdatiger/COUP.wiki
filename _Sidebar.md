@@ -1,4 +1,4 @@
-[INDEX](https://github.com/lambdatiger/COUP/wiki)
+[INDEX](https://github.com/lambdatiger/COUP/wiki/Index)
 
 
 :red_circle: EAST - Vehicles
