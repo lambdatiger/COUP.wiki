@@ -1,4 +1,4 @@
-# Home - Community Optics Upgrade Project
+# Community Optics Upgrade Project
 
 Welcome to the **Community Optics Upgrade Project** wiki!
 
