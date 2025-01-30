@@ -45,7 +45,7 @@ This page is an index; it will list references to pages describing optics change
 | ---- | --------- | ------ |
 | ZSU-23-4 | TPKU-2 | AA Reticle (ZSU-23), Ground Target Reticle? |
 
-#### Statics
+#### Static
 
 | Name | Optics |
 | ---- | ------ |
@@ -57,6 +57,6 @@ This page is an index; it will list references to pages describing optics change
 
 ### EAST
 
-#### Gunner
-
 #### Commander
+
+#### Gunner
