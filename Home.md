@@ -53,7 +53,7 @@ This page is an index; it will list references to pages describing optics change
 | SPG-9 | PGOK-9 |
 | 9M113 Konkurs (AT-5) | 9Sh119 |
 
-## Sighting units
+## Optics
 
 ### EAST
 
