@@ -1,6 +1,6 @@
 ## :european_post_office: Root
 
-[INDEX](https://github.com/lambdatiger/COUP/wiki/Index)
+- [Index](https://github.com/lambdatiger/COUP/wiki/Index)
 
 ## :red_circle: East
 Vehicles
