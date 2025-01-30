@@ -1,7 +1,7 @@
 [Index](https://github.com/lambdatiger/COUP/wiki)
 
 
-:red_circle: East :red_circle:
+:red_circle: EAST :red_circle:
 - :bus: Vehicles
    - [APCs](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-APCs)
    - [IFVs](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-IFVs)
@@ -14,7 +14,7 @@
    - [Gunner](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner)
 
 
-:large_blue_circle: West :large_blue_circle:
+:large_blue_circle: WEST :large_blue_circle:
 - :bus: Vehicles
    - APCs
    - IFVs
