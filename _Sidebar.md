@@ -1,5 +1,4 @@
 * [Home](https://github.com/lambdatiger/COUP/wiki)
-
 * :red_circle: East
   - :bus: Vehicles
      - [APCs](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Vehicles-%E2%80%90-APCs)
