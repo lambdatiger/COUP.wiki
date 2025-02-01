@@ -18,7 +18,11 @@ Sight mode selected influences which weapons are available; day and night modes 
 
 The disadvantage of this approach, in my opinion, is that player loses direct control of currently selected weapon - your primary tool as a gunner of interacting with game world; not to mention that if you just intend to switch cannon sight mode, you will have to go through another UI transition first for weapon you don't need in this particular scenario.
 
-Extrapolating this to more abstract use cases, if, say, specific vehicle's weapon would support several additional sight modes (i.e. day and night modes for ATGM grid) they would have to exist in sight mode pool for an entire turret, which further increases transition time between modes for a specific weapon along with player's frustration.
+Extrapolating this to more abstract use cases, if, say, specific vehicle's weapon would support several additional sight modes (i.e. day and night modes for ATGM grid) they would have to exist in sight mode pool for an entire turret:
+> Gun (Day) > Gun (NV) > Missile (Day) > Missile (Night)
+
+which would further increase transition time between modes for a specific weapon along with player's frustration.
+
 
 ## Proposition
 Taking all of the above into account, I would like to propose to introduce similar but more weapon-centric sight mode switching system.
