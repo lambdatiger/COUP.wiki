@@ -25,7 +25,7 @@ which would further increase transition time between modes for a specific weapon
 
 
 ## Proposition
-Taking all of the above into account, I would like to propose to introduce similar but more weapon-centric sight mode switching system.
+Taking all of the above into account, I would like to propose similar but more weapon-centric sight mode switching system.
 
 Base constraints:
 - Gunner can cycle through all available weapons in the turret at any point, no matter which scope mode is active 
