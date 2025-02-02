@@ -10,11 +10,11 @@ This page is wiki-wide index; it will list references to pages describing optics
 | -------- | ---- | --------- | ------ |
 | CUP | MT-LB | --- | PP-61B | 
 | CWR | MT-LB (Strela) | --- | 9Sh127 |
-| CUP | BRDM-2 | TPKU-2B | PP-61A |
-| CUP | BRDM-2 (Konkurs) | --- | 9Sh119 |
-| CUP | BTR-60PB | TPKU-2B | PP-61A | 
-| CUP | BTR-80 | TKN-3 | 1PZ-7 |
-| CUP | BTR-80A | TKN-3MB | 1PZ-9 (day), 1PN96 (night) | 
+| CUP | BRDM-2 | TPKU-2B (Day), TKN-1S (NV) | PP-61A (Day) |
+| CUP | BRDM-2 (Konkurs) | --- | 9Sh119M1 (Day) |
+| CUP | BTR-60PB | TPKU-2B (Day), TKN-1S (NV) | PP-61A | 
+| CUP | BTR-80 | TKN-3 (Day, NV) | 1PZ-7 |
+| CUP | BTR-80A | TKN-3MB (Day, NV) | 1PZ-9 (Day), 1PN96 (NV) | 
 
 #### IFVs
 
@@ -29,9 +29,9 @@ This page is wiki-wide index; it will list references to pages describing optics
 | Base Mod | Name | Commander | Gunner |
 | -------- | ---- | --------- | ------ |
 | CWR | PT-76 | TPKU-2 | TShK-66 | 
-| CUP | T-55/T-55A | TPKU-2B | TSh2B-32P, TPN-1-22-11 |
+| CUP | T-55/T-55A | TPKU-2B | TSh2B-32P (Day), TPN-1-22-11 (NV) |
 | CWR | T-55AMV | TPKU-2B | TShS-32PVM |
-| CWR | T-64B/T-64BV | TKN-3V | 1G42 (day), TPN1-49-23 (night) |
+| CWR | T-64B/T-64BV | TKN-3V | 1G42 (Day), TPN1-49-23 (NV) |
 | CUP | T-72A | TKN-3 | 1A40 |
 | CWR | T-72B1 | TKN-3 | 1A40-1 |
 
@@ -47,17 +47,16 @@ This page is wiki-wide index; it will list references to pages describing optics
 | -------- | ---- | ------ |
 | CUP | ZU-23 | AA Reticle (ZU-23) |
 | CUP | SPG-9 | PGOK-9 |
-| CWR | 9M113 Konkurs (AT-5) | 9Sh119 |
+| CWR | 9M113 Konkurs (AT-5) | 9Sh119M1 |
 
 ## Optics
 
 ### EAST
 
 #### Commander
-- TPKU-2
-- TPKU-2B
-- TKN-3
-- TKN-3V
+- TPKU-2/TPKU-2B
+- TKN-1S
+- TKN-3/TKN-3V
 - TKN-3MB
 
 #### Gunner
