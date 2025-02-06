@@ -1,1 +1,74 @@
-TODO
+This page lists all eastern vehicle commander optics and their properties in COUP.
+
+# TPKU-2 (ТПКУ-2)
+One of the iterations of TPK-1, it found it's way into majority of eastern armor produced around the first generation of MBTs.
+
+## Specifications
+
+| Type | Day |
+| ---- | --- |
+| Magnification | 5x |
+| FOV | 7,5* |
+
+## Grid
+![Untitled-1](https://github.com/user-attachments/assets/8af8655d-c5cb-4d92-b777-e7a7fc6153e4)
+
+
+Scope features angle grid at the center (both vertical and horizontal lines), and stadiametric rangefinder grid at the bottom.
+
+### Angle Grid
+Angle grid is located above and to the flanks of crosshair, and consists of a series of equally distanced vertical and horizontal lines<br>
+Both vertical and horizontal lines possess scale interval of 4 milliradian, and could also be used for rangefinding if target's dimensions - either height or width - are known.
+
+To determine distance to the target, the following formula could be used:
+
+```math
+Distance = \frac{Dimension}{Angle}
+```
+<br>where $Angle$ is radian angle under which target's $Dimension$ could be observed.
+
+#### Example:
+
+Assume that target covers entire space between two neighboring grids, while having width $Dimension_t = 2 m$<br>
+Then, distance to the target would be $Distance_t = \frac{2}{0.004 * 1} = 500$ (meters) 
+
+### Rangefinding Grid
+Rangefinding grid is located below scope crosshairs, and consists of two elements - straight solid, and dashed curved lines.<br>
+This grid is intended to be used to measure rough distance to enemy armor at a glance by using vehicle's height, assumed to be 2.7 meters that was average for western tanks at the time.
+
+To measure rough distance to target, fit it between solid line at the bottom and dashed curve at the top - value of the number above the section of curved line would be your rough distance to the target in hundreds of meters, i.e. target measuring at 8 would be ~800 meters away.
+
+## Notes
+Try to be generous with FOV for gameplay reasons; on most of the vehicles with these optics commander does not have access to prism observation devices.
+
+# TKN-1S
+
+(ТКН-1С)
+
+## Specifications
+
+## Grid
+
+## Features
+
+
+# TKN-3
+
+(ТКН-3)
+
+## Specifications
+
+## Grid
+
+## Features
+
+
+# TKN-3MB
+
+(ТКН-3МБ)
+
+## Specifications
+
+## Grid
+
+## Features
