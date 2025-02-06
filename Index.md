@@ -29,7 +29,7 @@ This page is wiki-wide index; it will list references to pages describing optics
 | Base Mod | Name | Commander | Gunner |
 | -------- | ---- | --------- | ------ |
 | CWR | PT-76 | TPKU-2 | TShK-66 | 
-| CUP | T-55/T-55A | TPKU-2B | TSh2B-32P (Day), TPN-1-22-11 (NV) |
+| CUP | T-55/T-55A | TPKU-2B, TKN-1 | TSh2B-32P (Day), TPN-1-22-11 (NV) |
 | CWR | T-55AMV | TPKU-2B | TShS-32PVM |
 | CWR | T-64B/T-64BV | TKN-3V | 1G42 (Day), TPN1-49-23 (NV) |
 | CUP | T-72A | TKN-3 | 1A40 |
@@ -55,7 +55,7 @@ This page is wiki-wide index; it will list references to pages describing optics
 
 #### Commander
 - TPKU-2/TPKU-2B
-- TKN-1S
+- TKN-1/TKN-1S
 - TKN-3/TKN-3V
 - TKN-3MB
 
