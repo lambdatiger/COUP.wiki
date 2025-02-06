@@ -54,9 +54,9 @@ This page is wiki-wide index; it will list references to pages describing optics
 ### EAST
 
 #### Commander
-- TPKU-2/TPKU-2B
-- TKN-1/TKN-1S
-- TKN-3/TKN-3V
-- TKN-3MB
+- [TPKU-2/TPKU-2B](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#tpku-2-%D1%82%D0%BF%D0%BA%D1%83-2)
+- [TKN-1/TKN-1S](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#tkn-1s-%D1%82%D0%BA%D0%BD-1%D1%81)
+- [TKN-3/TKN-3V](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#tkn-1s-%D1%82%D0%BA%D0%BD-1%D1%81)
+- [TKN-3MB](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#tkn-1s-%D1%82%D0%BA%D0%BD-1%D1%81)
 
 #### Gunner
