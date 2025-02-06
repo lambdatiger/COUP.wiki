@@ -41,9 +41,19 @@ To measure rough distance to target, fit it between solid line at the bottom and
 ## Notes
 Try to be generous with FOV for gameplay reasons; on most of the vehicles with these optics commander does not have access to prism observation devices.
 
-# TKN-1S
+# TKN-1S (ТКН-1С)
+NV-only commander optics installed in place of TPKU-2 during nighttime operations.
 
-(ТКН-1С)
+## Specifications
+
+## Grid
+
+## Features
+
+## Notes
+IRL requires IR spotlight (Luna, OU-3GA-2M) to function, otherwise acts as your typical generation 1 NVG.
+
+# TKN-3 (ТКН-3)
 
 ## Specifications
 
@@ -52,20 +62,7 @@ Try to be generous with FOV for gameplay reasons; on most of the vehicles with t
 ## Features
 
 
-# TKN-3
-
-(ТКН-3)
-
-## Specifications
-
-## Grid
-
-## Features
-
-
-# TKN-3MB
-
-(ТКН-3МБ)
+# TKN-3MB (ТКН-3МБ)
 
 ## Specifications
 
