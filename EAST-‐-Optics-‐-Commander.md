@@ -54,10 +54,17 @@ NV-only commander optics installed in place of TPKU-2 during nighttime operation
 IRL requires IR spotlight (Luna, OU-3GA-2M) to function, otherwise acts as your typical generation 1 NVG.
 
 # TKN-3 (ТКН-3)
+Standard commander observation device for majority of eastern APCs and AFVs, featuring integrated dual night and day modes.
 
 ## Specifications
+| Type | Day | NV |
+| ---- | --- | -- |
+| Magnification | TODO | TODO |
+| FOV | TODO | TODO |
+
 
 ## Grid
+![Untitled-2](https://github.com/user-attachments/assets/3f68fb46-6a59-40a6-b17f-0a587ae7b784)
 
 ## Features
 
