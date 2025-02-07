@@ -59,15 +59,18 @@ Standard commander observation device for majority of eastern APCs and AFVs, fea
 ## Specifications
 | Type | Day | NV |
 | ---- | --- | -- |
-| Magnification | TODO | TODO |
-| FOV | TODO | TODO |
+| Magnification | 5x | 4.2x |
+| FOV | 10* | 7* |
 
 
 ## Grid
 ![Untitled-2](https://github.com/user-attachments/assets/3f68fb46-6a59-40a6-b17f-0a587ae7b784)
 
-## Features
+Grid features the same elements as on [TPKU optics](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#grid) with the very same rangefinding capabilities; only change is repositioning of it's elements in scope area.<br>
+Scale interval on angle grid remained the same - 4 milliradian between neighboring lines - and so did the base height for rangefinding grid (2.7 meters). 
 
+## Notes
+As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight on darker nights to function.
 
 # TKN-3MB (ТКН-3МБ)
 
