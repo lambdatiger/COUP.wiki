@@ -57,7 +57,7 @@ TODO
 IRL requires IR spotlight (Luna, OU-3GA-2M) to function, otherwise acts as your typical generation 1 NVG.
 
 # TKN-3 (ТКН-3)
-Standard commander observation device for majority of later eastern APCs and IFVs, featuring integrated dual night and day modes.
+Standard commander observation device for majority of eastern 2nd generation MBTs, IFVs and later APC models, featuring integrated dual night and day modes.
 
 ## Specifications
 | Type | Day | NV |
