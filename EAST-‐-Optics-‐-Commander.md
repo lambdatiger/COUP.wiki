@@ -45,16 +45,19 @@ Try to be generous with FOV for gameplay reasons; on most of the vehicles with t
 NV-only commander optics installed in place of TPKU-2 during nighttime operations.
 
 ## Specifications
+TODO - Awaiting manual
 
 ## Grid
+TODO
 
 ## Features
+TODO
 
 ## Notes
 IRL requires IR spotlight (Luna, OU-3GA-2M) to function, otherwise acts as your typical generation 1 NVG.
 
 # TKN-3 (ТКН-3)
-Standard commander observation device for majority of eastern APCs and AFVs, featuring integrated dual night and day modes.
+Standard commander observation device for majority of later eastern APCs and IFVs, featuring integrated dual night and day modes.
 
 ## Specifications
 | Type | Day | NV |
@@ -69,13 +72,9 @@ Standard commander observation device for majority of eastern APCs and AFVs, fea
 Grid features the same elements as on [TPKU optics](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#grid) with the very same rangefinding capabilities; only change is repositioning of it's elements in scope area.<br>
 Scale interval on angle grid remained the same - 4 milliradian between neighboring lines - and so did the base height for rangefinding grid (2.7 meters). 
 
+
+NV grid gets green backlight but otherwise retains the same structure as day grid.
+
 ## Notes
-As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight on darker nights to function.
+As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate the area on darker nights.
 
-# TKN-3MB (ТКН-3МБ)
-
-## Specifications
-
-## Grid
-
-## Features
