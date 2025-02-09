@@ -59,3 +59,21 @@ This page is wiki-wide index; it will list references to pages describing optics
 - [TKN-3 Series (Early)](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#tkn-1s-%D1%82%D0%BA%D0%BD-1%D1%81)
 
 #### Gunner
+- AA Reticle (ZU-23)
+- AA Reticle (ZSU-23-4)
+- 1PN22M1
+- 1PZ-2
+- 1PZ-9
+- 9Sh119M1
+- 9Sh127
+- BPK-1-42, BPK-2-42
+- PGOK-9
+- PP-61B
+- PP-61A
+- TShK-66
+- TSh2B-32P
+- TShS-32PVM
+- TPN-1-22-11
+- TPN1-49-23
+- 1G42
+- 1A40
