@@ -30,7 +30,7 @@ TODO
 Pre-1974 2A28 gunner optics, featuring grid for HEAT (PG-15V) shot.
 
 ## Specifications
-| Type | Day | NV |
+| Property / Channel | Day | NV |
 | ---- | --- | -- |
 | Magnification | 6x | 6.7x |
 | FOV | 15* | 6* |
@@ -63,7 +63,7 @@ However, it would be great to keep it as an option documented for modmakers.
 Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids for HEAT and HE shots (PG-15V and OG-15V respectively).
 
 ## Specifications
-| Type | Day | NV |
+| Property / Channel | Day | NV |
 | ---- | --- | -- |
 | Magnification | 6x | 6.7x |
 | FOV | 15* | 6* |
@@ -79,7 +79,7 @@ Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids f
 Seemingly identical to 1PN22M1 save for bottom HE grid, but including drawing from manual for posterity.
 
 ### Night
-Same as 1PN22M1
+[Same as 1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv)
 
 ## Features
 ### Grids
