@@ -11,6 +11,8 @@ One of the iterations of TPK-1, it found it's way into majority of eastern armor
 | FOV | 7,5* |
 
 ## Grid
+### Day
+
 ![Untitled-1](https://github.com/user-attachments/assets/8af8655d-c5cb-4d92-b777-e7a7fc6153e4)
 
 ## Features
@@ -67,7 +69,10 @@ Standard commander observation device for majority of eastern 2nd generation MBT
 
 
 ## Grid
+### Day
 ![Untitled-2](https://github.com/user-attachments/assets/3f68fb46-6a59-40a6-b17f-0a587ae7b784)
+
+### NV
 
 NV grid gets green backlight but otherwise retains the same structure as day grid.
 
