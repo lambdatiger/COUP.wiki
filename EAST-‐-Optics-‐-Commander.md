@@ -13,7 +13,7 @@ One of the iterations of TPK-1, it found it's way into majority of eastern armor
 ## Grid
 ![Untitled-1](https://github.com/user-attachments/assets/8af8655d-c5cb-4d92-b777-e7a7fc6153e4)
 
-
+## Features
 Scope features angle grid at the center (both vertical and horizontal lines), and stadiametric rangefinder grid at the bottom.
 
 ### Angle Grid
@@ -69,12 +69,13 @@ Standard commander observation device for majority of eastern 2nd generation MBT
 ## Grid
 ![Untitled-2](https://github.com/user-attachments/assets/3f68fb46-6a59-40a6-b17f-0a587ae7b784)
 
+NV grid gets green backlight but otherwise retains the same structure as day grid.
+
+## Features
 Grid features the same elements as on [TPKU optics](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#grid) with the very same rangefinding capabilities; only change is repositioning of it's elements in scope area.<br>
 Scale interval on angle grid remained the same - 4 milliradian between neighboring lines - and so did the base height for rangefinding grid (2.7 meters). 
 
 
-NV grid gets green backlight but otherwise retains the same structure as day grid.
-
 ## Notes
-As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate the area on darker nights.
+As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate the area on darker nights and to spot tank-sized targets over 400 meters away.
 
