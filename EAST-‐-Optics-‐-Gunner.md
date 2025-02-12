@@ -30,7 +30,7 @@ TODO
 Pre-1974 2A28 gunner optics, featuring grid for HEAT (PG-15V) shot.
 
 ## Specifications
-| Property / Channel | Day | NV |
+| Property / Channel | Day | NV (I Gen) |
 | ---- | --- | -- |
 | Magnification | 6x | 6.7x |
 | FOV | 15* | 6* |
@@ -41,14 +41,14 @@ Pre-1974 2A28 gunner optics, featuring grid for HEAT (PG-15V) shot.
 <img src="https://github.com/user-attachments/assets/ff59e0b5-3e57-45f6-b208-08269f04a461" alt="1PN22M1" width="512" height="512"/>
 
 
-<br>Dimensions, measured in miliradians:<br><br>
+<br>Dimensions:<br><br>
 <img src="https://github.com/user-attachments/assets/7acfeb4e-cbf3-4779-b28a-17190729fcbc" alt="1PN22M1 Dimensions" width="512" height="512"/>
 
 
 ### NV
 <img src="https://github.com/user-attachments/assets/b6f07144-1bed-4cb9-bb09-2c8a48bbb19f" alt="1PN22 NV" width="512" height="512"/>
 
-<br>Dimensions, measured in miliradians:<br><br>
+<br>Dimensions:<br><br>
 <img src="https://github.com/user-attachments/assets/5d712548-5653-4efe-a992-a97d02351de0" alt="1PN22M1 Dimensions" width="512" height="512"/>
 
 ## Features
@@ -63,18 +63,35 @@ Sub-400 meter crosshair is what you would expect, it is gun's and coaxial machin
 Set of angle grid lines and chevrons at the center is used to aim HEAT shot and coaxial MG at a distance, as both have similar ballistics.
 <br>Lines and chevrons are grouped in the rows, each row denoting a distance in hundreds of meters to the target starting from 400 and scaling all the way up to 1300 meters.
 <br>Each column in the row denotes angle correction, and is intended to be used to lead moving targets; distance between two neighboring marks is specified as 5 milliradian.
-<br>Bottom two rows of chevrons are used for targets 1300 meters away, and adjustment selection depends on environment temperature; bottommost chevron row for <0 °C, topmost chevron row for ~0°C, and _bottom_ of 1200-meter row's mark for >0°C.
-<br>At any other distance aiming at a target must be done using _top_ of the chevron or mark in corresponding row.
+<br>Bottom two rows of chevrons are used for targets 1300 meters away, and their use depends on environment temperature:
+- Under 0 °C, use bottommost chevron row.
+- At and around 0°C, use topmost chevron row.
+- Over 0 °C, use _bottom_ of 1200-meter row's mark.
+
+At any other distance aiming at a target must be done using _top_ of the chevron or mark in corresponding row.
 <br>
 <br>
 Stadiametric rangefinder grid is used to assess a rough range to the enemy vehicle at a glance, hence why it's premeasured for 2.7 meter-high targets which was within the common ballpark for western armor at the time.
 <br>To measure a distance to 2.7 meter-high target, fit it between solid and dashed lines inside rangefinder reticle - number at the top would denote a rough distance in hundreds of meters to the target.
 <br>
 <br>
-Malyutka ATGM crosshair is used to align missile rail's elevation with target before commencing launch, primarily so ATGM would clear the ground and low obstacles on it's initial segment of flight path.
-<br>If Malyutka ATGM is not installed (i.e. BMP-1P), it serves no purpose.
+Malyutka ATGM crosshair is used to align missile rail's elevation with target before commencing launch, primarily so ATGM would clear the ground and ground level obstacles on it's initial segment of flight path.
+<br>If Malyutka ATGM is not installed (i.e. BMP-1P), it serves no other purpose.
 
 #### NV
+NV grid is much simpler compared to it's day counterpart, containing singular chevron, two vertical and two horizontal lines.
+<br>
+<br>
+Chevron and two vertical lines are ranged at 400, 600 and 800 meters respectively.
+<br>Grid use depends on environment temperature:
+- Over +10°C, use top of chevron or respective line for aiming
+- Between +10°C and -10°C, use middle of chevron or respective line
+- Under -10°C, use bottom of chevron or respective line 
+
+Horizontal lines are used, as you would expect, for leading moving targets and are located 10 milliradian away from each other.
+<br>
+<br>
+Should be noted that optic's distancing options fit well for general capabilities of it's NV channel, as it was expected to spot vehicle-sized targets up to 400 meters away without IR spotlight.
 
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
