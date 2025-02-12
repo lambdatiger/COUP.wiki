@@ -53,7 +53,31 @@ Pre-1974 2A28 gunner optics, featuring grid for HEAT (PG-15V) shot.
 
 ## Features
 ### Grids
-TODO
+#### Day
+Day grid contains several elements - sub-400 meters crosshair at the top, set of angle grid lines and chevrons in the center, stadiametric rangefinder for 2.7 meter-high targets to the right and ATGM crosshair at the bottom.
+<br>
+<br>
+Sub-400 meter crosshair is what you would expect, it is gun's and coaxial machinegun's zero.
+<br>
+<br>
+Set of angle grid lines and chevrons at the center is used to aim HEAT shot and coaxial MG at a distance, as both have similar ballistics.
+<br>Lines and chevrons are grouped in the rows, each row denoting a distance in hundreds of meters to the target starting from 400 and scaling all the way up to 1300 meters.
+<br>Each column in the row denotes angle correction, and is intended to be used to lead moving targets; distance between two neighboring marks is specified as 5 milliradian.
+<br>Bottom two rows of chevrons are used for targets 1300 meters away, and adjustment selection depends on environment temperature; bottommost chevron row for <0 °C, topmost chevron row for ~0°C, and _bottom_ of 1200-meter row's mark for >0°C.
+<br>At any other distance aiming at a target must be done using _top_ of the chevron or mark in corresponding row.
+<br>
+<br>
+Stadiametric rangefinder grid is used to assess a rough range to the enemy vehicle at a glance, hence why it's premeasured for 2.7 meter-high targets which was within the common ballpark for western armor at the time.
+<br>To measure a distance to 2.7 meter-high target, fit it between solid and dashed lines inside rangefinder reticle - number at the top would denote a rough distance in hundreds of meters to the target.
+<br>
+<br>
+Malyutka ATGM crosshair is used to align missile rail's elevation with target before commencing launch, primarily so ATGM would clear the ground and low obstacles on it's initial segment of flight path.
+<br>If Malyutka ATGM is not installed (i.e. BMP-1P), it serves no purpose.
+
+#### NV
+
+### Illumination
+Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
 ## Notes
 Used on _very_ early BMP-1s that wouldn't have carried HE shot; CWR takes place in 1982, at which point most of the vehicles would have been refitted with new optics.<br>
