@@ -139,6 +139,9 @@ Temperature adjustments are not needed for HE shot.
 #### NV
 No change from [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-1); important to note that M1 NV grid was made with HEAT shot in mind, so it **will not** be compatible with HE.
 
+### Illumination
+Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
+
 ## Notes
 Mainline 2A28 sight, should be used on all of CUP and CWR BMP-1s.
 
