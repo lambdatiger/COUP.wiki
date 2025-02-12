@@ -114,7 +114,7 @@ Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids f
 ### Day
 <img src="https://github.com/user-attachments/assets/5f99c5e3-daab-4cbd-b56e-8eac0b045897" alt="1PN22M2" width="512" height="512"/>
 
-<br>Dimensions, measured in miliradians:<br><br>
+<br>Dimensions:<br><br>
 <img src="https://github.com/user-attachments/assets/8d960501-2e64-461c-80ca-2bd0d4157d5b" alt="1PN22M2 Dimensions" width="512" height="512"/>
 
 Seemingly identical to 1PN22M1 save for bottom HE grid, but including drawing from manual for posterity.
@@ -124,7 +124,20 @@ Seemingly identical to 1PN22M1 save for bottom HE grid, but including drawing fr
 
 ## Features
 ### Grids
-TODO
+#### Day
+Very similar to it's predecessor, [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-1) with additional, much longer scale added for HE shot to the right of the scope's center.
+<br> БР (left, "armor piercing") scale denotes HEAT shot grid, and ОГ (right, "fragmentation grenade") scale denotes HE grid.
+<br>
+<br>
+First third of HE grid reuses existing HEAT grid, rest is extended below the scope center.
+<br>Due to the fact of HE shot having much steeper ballistics compared to initial grid, aiming is a little awkward; if target is at:
+- 300, 400, 500, 700, 900 meters use bottom of the corresponding row's line for aiming
+- any other distance not listed above, use top of corresponding row's chevron or line (as you would with HEAT shot)
+
+Temperature adjustments are not needed for HE shot.
+
+#### NV
+No change from [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-1); important to note that M1 NV grid was made with HEAT shot in mind, so it **will not** be compatible with HE.
 
 ## Notes
 Mainline 2A28 sight, should be used on all of CUP and CWR BMP-1s.
