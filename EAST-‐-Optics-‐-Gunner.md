@@ -104,7 +104,7 @@ However, it would be great to keep it as an option documented for modmakers.
 Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids for HEAT and HE shots (PG-15V and OG-15V respectively).
 
 ## Specifications
-| Property / Channel | Day | NV |
+| Property / Channel | Day | NV (I Gen) |
 | ---- | --- | -- |
 | Magnification | 6x | 6.7x |
 | FOV | 15* | 6* |
