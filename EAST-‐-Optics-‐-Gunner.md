@@ -120,12 +120,12 @@ Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids f
 
 Seemingly identical to 1PN22M1 save for bottom HE grid, but including drawing from manual for posterity.
 
-### Night
+### NV
 [Same as 1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv)
 
 ## Usage
 ### Day Grid
-Very similar to it's predecessor, [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-1) with additional, much longer scale added for HE shot to the right of the scope's center.
+Very similar to it's predecessor, [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-grid) with additional, much longer scale added for HE shot to the right of the scope's center.
 <br> БР (left, "armor piercing") scale denotes HEAT shot grid, and ОГ (right, "fragmentation grenade") scale denotes HE grid.
 <br>
 <br>
@@ -137,7 +137,7 @@ First third of HE grid reuses existing HEAT grid, rest is extended below the sco
 Temperature adjustments are not needed for HE shot.
 
 ### NV Grid
-No change from [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-1); important to note that M1 NV grid was made with HEAT shot in mind, so it **will not** be compatible with HE.
+No change from [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-grid); important to note that M1 NV grid was made with HEAT shot in mind, so it **will not** be compatible with HE.
 
 ## Additional Features
 ### Illumination
