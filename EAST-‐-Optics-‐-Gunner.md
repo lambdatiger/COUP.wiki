@@ -51,9 +51,8 @@ Pre-1974 2A28 gunner optics, featuring grid for HEAT (PG-15V) shot.
 <br>Dimensions:<br><br>
 <img src="https://github.com/user-attachments/assets/5d712548-5653-4efe-a992-a97d02351de0" alt="1PN22M1 Dimensions" width="512" height="512"/>
 
-## Features
-### Grids
-#### Day
+## Usage
+### Day Grid
 Day grid contains several elements - sub-400 meters crosshair at the top, set of angle grid lines and chevrons in the center, stadiametric rangefinder for 2.7 meter-high targets to the right and ATGM crosshair at the bottom.
 <br>
 <br>
@@ -78,7 +77,7 @@ Stadiametric rangefinder grid is used to assess a rough range to the enemy vehic
 Malyutka ATGM crosshair is used to align missile rail's elevation with target before commencing launch, primarily so ATGM would clear the ground and ground level obstacles on it's initial segment of flight path.
 <br>If Malyutka ATGM is not installed (i.e. BMP-1P), it serves no other purpose.
 
-#### NV
+### NV Grid
 NV grid is much simpler compared to it's day counterpart, containing singular chevron, two vertical and two horizontal lines.
 <br>
 <br>
@@ -93,6 +92,8 @@ Horizontal lines are used, as you would expect, for leading moving targets and a
 <br>
 Should be noted that optic's distancing options fit well for general capabilities of it's NV channel, as it was expected to spot vehicle-sized targets up to 400 meters away without IR spotlight.
 
+
+## Additional Features
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
@@ -122,9 +123,8 @@ Seemingly identical to 1PN22M1 save for bottom HE grid, but including drawing fr
 ### Night
 [Same as 1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv)
 
-## Features
-### Grids
-#### Day
+## Usage
+### Day Grid
 Very similar to it's predecessor, [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-1) with additional, much longer scale added for HE shot to the right of the scope's center.
 <br> БР (left, "armor piercing") scale denotes HEAT shot grid, and ОГ (right, "fragmentation grenade") scale denotes HE grid.
 <br>
@@ -136,9 +136,10 @@ First third of HE grid reuses existing HEAT grid, rest is extended below the sco
 
 Temperature adjustments are not needed for HE shot.
 
-#### NV
+### NV Grid
 No change from [1PN22M1](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-1); important to note that M1 NV grid was made with HEAT shot in mind, so it **will not** be compatible with HE.
 
+## Additional Features
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
