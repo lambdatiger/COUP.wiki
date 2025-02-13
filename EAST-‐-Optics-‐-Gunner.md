@@ -218,7 +218,7 @@ Pre-1986 2A42 gunner optics, featuring grid for
 <img src="https://github.com/user-attachments/assets/ed9e2062-7f2a-4b0c-9e07-5246ee8f079d" alt="BPK-1-42" width="512" height="512"/>
 
 ### NV
-<img src="https://github.com/user-attachments/assets/94cf5948-aed2-4c3a-87a8-5cb75070e7c2" alt="BPK-1-42 NV" width="512" height="512"/>
+<img src="https://github.com/user-attachments/assets/fc32df01-88fa-43f8-bdd9-36b8d3c30360" alt="BPK-1-42 NV" width="512" height="512"/>
 
 ## Usage
 ### Day Grid
