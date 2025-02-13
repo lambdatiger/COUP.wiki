@@ -204,17 +204,34 @@ TODO
 
 # BPK-1-42
 
+Pre-1986 2A42 gunner optics, featuring grid for 
+
 ## Specifications
-TODO
+| Property / Channel | Day | NV (II Gen) |
+| ---- | --- | -- |
+| Magnification | 5.6x | 5x |
+| FOV | 10* | 8* |
+| Grid Illumination | Toggled (Orange Yellow) | Enabled (Green) |
 
 ## Grid
-TODO
+### Day
+<img src="https://github.com/user-attachments/assets/ed9e2062-7f2a-4b0c-9e07-5246ee8f079d" alt="BPK-1-42" width="512" height="512"/>
 
-## Features
-TODO
+### NV
+<img src="https://github.com/user-attachments/assets/94cf5948-aed2-4c3a-87a8-5cb75070e7c2" alt="BPK-1-42 NV" width="512" height="512"/>
+
+## Usage
+### Day Grid
+
+### NV Grid
+
+## Additional Features
+### Illumination
+Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
 ## Notes
-TODO
+Used on pre-1986 BMP-2 production, which fits within CWR timeframe (1982-1985).
+<br>CUP-era BMP-2s would have been refitted with revised BPK-2-42.
 
 # BPK-2-42
 
