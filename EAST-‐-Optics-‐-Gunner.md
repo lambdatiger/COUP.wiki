@@ -224,10 +224,37 @@ Simply a subset of day grid, as seen on second picture:<br>
 
 ## Usage
 ### Day Grid
+Day grid contains 4 primary elements - reticle chevron with four vertical lines in the center, two ranging subgrids flanking the chevron, and rangefinder under right (HE-FRAG + MG) ranging subgrid.
+<br>
+<br>
+Reticle is pretty simple; it consists of one chevron and four vertical angle correction lines, two to each side of the chevron; distance between two neighboring lines is measured at 4 milliradian.
+<br>Aiming should be done using top of the chevron or corresponding line.
+<br>
+<br>
+Ranging subgrids are featured for the following weapons:
+- 2A42 AP (БР, "armor piercing") shot, located to the left of the reticle; ranging from 0 to 2000 meters.
+- 2A42 HE (ОФЗ, "fragmentation high explosive") shot, located to the right of the reticle; ranging from 0 to 4000 meters.
+- Coaxial PK machinegun (ПКТ, "Machinegun, Kalashnikov, Tank"), located to the right of the reticle and combined with 2A42 HE subgrid; ranging from 0 to 2000 meters.
+
+Each subgrid has two scales and one index tab, latter marked in red on [day grid picture](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-2).
+<br>AP subgrid uses both scales on left and right for ranging in it's corresponding section; on the opposite side HE uses left and PK uses right scales for ranging.
+<br>Operator zeroes their optics mechanically - reticle, both subgrids and rangefinder can be dragged up or down together while the index tabs remains static. 
+<br>Hence, in order to zero the sight at desired distance, operator drags the grid up or down until index tab matches the desired distance for used weapon and ammo combination, as seen here:
+
+<img src="https://github.com/user-attachments/assets/90a8e6fe-b9b4-497d-987a-419ed18053a2" alt="BPK-1-42 Zeroed" width="512" height="512"/>
+
+<br>Note the index tabs marked in red; in this particular example cannon is zeroed for 2 km if using AP shot, slightly above 1800 meters for HE and 950-1000 meters for PK.
+<br>
+<br>
+Finally, rangefinder grid is typical for eastern optics of it's time, and is set up to enable operator to measure distance to 2.7 meter-high target at a glance within 600 to 2000 meters.
+<br>To do so, fit the target between solid line at the bottom of rangefinder and numbered dash at the top - the number above the dash will indicate rough distance to the target in hundreds of meters.
 
 ### NV Grid
 
 ## Additional Features
+### Moving grid
+TODO
+
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
