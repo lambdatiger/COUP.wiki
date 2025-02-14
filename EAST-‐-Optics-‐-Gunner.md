@@ -113,7 +113,7 @@ Late (installed on BMP-1s after July 1974) 2A28 gunner optics, featuring grids f
 
 ## Grid
 ### Day
-<img src="https://github.com/user-attachments/assets/5f99c5e3-daab-4cbd-b56e-8eac0b045897" alt="1PN22M2" width="512" height="512"/>
+<img src="https://github.com/user-attachments/assets/9726d31e-ae92-4f24-a5c8-d1e69d6816f9" alt="1PN22M2" width="512" height="512"/>
 
 <br>Dimensions:<br><br>
 <img src="https://github.com/user-attachments/assets/8d960501-2e64-461c-80ca-2bd0d4157d5b" alt="1PN22M2 Dimensions" width="512" height="512"/>
