@@ -204,7 +204,7 @@ TODO
 
 # BPK-1-42
 
-Pre-1986 2A42 gunner optics, featuring grid for 
+Pre-1986 2A42 gunner optics, featuring grid for AP, HE shot and coaxial PK machine gun.
 
 ## Specifications
 | Property / Channel | Day | NV (II Gen) |
@@ -237,19 +237,19 @@ Ranging subgrids are featured for the following weapons:
 - Coaxial PK machinegun (ПКТ, "Machinegun, Kalashnikov, Tank"), located to the right of the reticle and combined with 2A42 HE subgrid; ranging from 0 to 2000 meters.
 
 Each subgrid has two scales and one index tab, latter marked in red on [day grid picture](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-2).
-<br>AP subgrid uses both scales on left and right for ranging in it's corresponding section; on the opposite side HE uses left and PK uses right scales for ranging.
-<br>Operator zeroes their optics mechanically - reticle, both subgrids and rangefinder can be dragged up or down together while the index tabs remains static. 
-<br>Hence, in order to zero the sight at desired distance, operator drags the grid up or down until index tab matches the desired distance for used weapon and ammo combination, as seen here:
+<br>Operator zeroes their optics mechanically - reticle, both subgrids and rangefinder can be dragged up or down together while the index tabs remains static; note that grid movement is vertical only.
+<br>Hence, in order to zero the sight at desired distance, operator has to move the grid into position where index tab matches the desired distance for used weapon and ammo combination on corresponding ranging subgrid, as seen here:
 
 <img src="https://github.com/user-attachments/assets/90a8e6fe-b9b4-497d-987a-419ed18053a2" alt="BPK-1-42 Zeroed" width="512" height="512"/>
 
 <br>Note the index tabs marked in red; in this particular example cannon is zeroed for 2 km if using AP shot, slightly above 1800 meters for HE and 950-1000 meters for PK.
 <br>
 <br>
-Finally, rangefinder grid is typical for eastern optics of it's time, and is set up to enable operator to measure distance to 2.7 meter-high target at a glance within 600 to 2000 meters.
+Finally, rangefinder grid is typical for eastern optics of it's time, and is set up to enable operator to measure distances to 2.7 meter-high targets at a glance within 600 to 2000 meters.
 <br>To do so, fit the target between solid line at the bottom of rangefinder and numbered dash at the top - the number above the dash will indicate rough distance to the target in hundreds of meters.
 
 ### NV Grid
+
 
 ## Additional Features
 ### Moving grid
