@@ -249,12 +249,11 @@ Finally, rangefinder grid is typical for eastern optics of it's time, and is set
 <br>To do so, fit the target between solid line at the bottom of rangefinder and numbered dash at the top - the number above the dash will indicate rough distance to the target in hundreds of meters.
 
 ### NV Grid
+NV grid contains only a subset of day grid, specifically the reticle chevron and four vertical lines in the center; these elements maintain the same size and positioning as on day grid.
+<br>While NV grid does not provision for ranging subreticles, it's zero can still be adjusted and is translated when switching between NV and day channels - so, the zeroing set on day channel will be maintained on NV channel and vice versa.
 
 
 ## Additional Features
-### Moving grid
-TODO
-
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
