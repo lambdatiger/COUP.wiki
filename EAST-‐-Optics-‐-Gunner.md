@@ -254,26 +254,46 @@ NV grid contains only a subset of day grid, specifically the reticle chevron and
 
 
 ## Additional Features
+### Adjustable Grid
+Grid is required to be adjusted mechanically to zero the weapon.
+
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
 ## Notes
 Used on pre-1986 BMP-2 production, which fits within CWR timeframe (1982-1985).
-<br>CUP-era BMP-2s would have been refitted with revised BPK-2-42.
 
 # BPK-2-42
 
+Revised BPK-1-42 featuring improved magnification and minor grid changes.
+<br>Used on post-1986 BMP-2 production.
+
 ## Specifications
-TODO
+| Property / Channel | Day | NV (II Gen) |
+| ---- | --- | -- |
+| Magnification | 6x | 5.5x |
+| FOV | 10* | 6*40' |
+| Grid Illumination | Toggled (Red) | Enabled (Green) |
 
 ## Grid
 TODO
 
+## Usage
+### Day Grid
+See [BPK-1-42 Day Grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-grid-2); 2-42 only moved rangefinding grid under AP subgrid, it's properties remained the same.
+
+### NV Grid
+See [BPK-1-42 NV Grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-grid-2).
+
 ## Features
-TODO
+### Adjustable Grid
+Grid is required to be adjusted mechanically to zero the weapon.
+
+### Illumination
+Day grid can be illuminated for use in low visibility conditions, NV grid is permanently illuminated.
 
 ## Notes
-TODO
+Mainline revision, fitting within CUP timeframe for BMP-2s.
 
 # PGOK-9
 
