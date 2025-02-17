@@ -218,7 +218,8 @@ Pre-1986 2A42 gunner optics, featuring grid for AP, HE shot and coaxial PK machi
 <img src="https://github.com/user-attachments/assets/ed9e2062-7f2a-4b0c-9e07-5246ee8f079d" alt="BPK-1-42" width="512" height="512"/>
 
 ### NV
-Simply a subset of day grid, as seen on second picture:<br>
+Simply a subset of day grid, as seen on second picture:
+
 <img src="https://github.com/user-attachments/assets/fc32df01-88fa-43f8-bdd9-36b8d3c30360" alt="BPK-1-42 NV" width="512" height="512"/>
 <img src="https://github.com/user-attachments/assets/6456d1d0-e3c1-414c-86bf-4673be7e99d6" alt="BPK-1-42 NV" width="512" height="512"/>
 
