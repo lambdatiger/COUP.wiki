@@ -293,7 +293,11 @@ Same as 1-42, NV grid is subset of day grid:
 
 ## Usage
 ### Day Grid
-See [BPK-1-42 Day Grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-grid-2); 2-42 only moved rangefinding grid under AP subgrid, it's properties remained the same.
+See [BPK-1-42 Day Grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-grid-2); operation of 2-42 is largely unchanged save for rangefinding grid and altered scale step on ranging subgrids.
+<br>
+<br>
+Rangefinding grid was adapted for targets that are 2.2 meters high, otherwise it's used in exactly the same manner as it's 1-42 counterpart.
+
 
 ### NV Grid
 See [BPK-1-42 NV Grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#nv-grid-2).
@@ -307,6 +311,7 @@ Day grid can be illuminated for use in low visibility conditions, NV grid is per
 
 ## Notes
 Mainline revision, fitting within CUP timeframe for BMP-2s.
+<br>These optics also featured backup reticle (depicted ![image](https://github.com/user-attachments/assets/4540a43d-88df-4250-94a9-845644bf488d)), consisting of 6 vertical lines in the first row and just one at the second - it was not normally used, and was intended to act as failsafe in case primary collimator failed.
 
 # PGOK-9
 
