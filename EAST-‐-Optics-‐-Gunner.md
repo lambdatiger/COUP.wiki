@@ -147,7 +147,23 @@ Day grid can be illuminated for use in low visibility conditions, NV grid is per
 Mainline 2A28 sight, should be used on all of CUP and CWR BMP-1s.
 
 # 1PZ-2
-2A42 commander's AA/backup sight.
+Late KPVT/PKT turret optics.
+
+## Specifications
+TODO
+
+## Grid
+TODO
+
+## Usage
+TODO
+
+## Features
+TODO
+
+
+# 1PZ-3
+2A42 commander's AA/backup optics.
 
 ## Specifications
 TODO
