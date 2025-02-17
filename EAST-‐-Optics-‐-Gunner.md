@@ -285,6 +285,7 @@ Revised BPK-1-42 featuring improved magnification and minor grid changes.
 
 ### NV
 Same as 1-42, NV grid is subset of day grid:
+
 <img src="https://github.com/user-attachments/assets/75c593ee-78ca-42d6-8004-4e30311ddf75" alt="BPK-2-42 NV" width="512" height="512"/>
 
 <br>Dimensions:<br><br>
