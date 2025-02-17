@@ -311,7 +311,10 @@ Day grid can be illuminated for use in low visibility conditions, NV grid is per
 
 ## Notes
 Mainline revision, fitting within CUP timeframe for BMP-2s.
-<br>These optics also featured backup reticle (depicted ![image](https://github.com/user-attachments/assets/4540a43d-88df-4250-94a9-845644bf488d)), consisting of 6 vertical lines in the first row and just one at the second - it was not normally used, and was intended to act as failsafe in case primary collimator failed.
+<br>These optics also featured backup reticle, consisting of 6 vertical lines in the first row and just one at the second - it was not normally used, and was intended to act as failsafe in case primary collimator failed:
+
+![BPK 2-42 Backup Reticle](https://github.com/user-attachments/assets/da2393e6-c53e-4118-9b50-351b5100f493)
+
 
 # PGOK-9
 
