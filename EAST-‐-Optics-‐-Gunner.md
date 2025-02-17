@@ -276,7 +276,18 @@ Revised BPK-1-42 featuring improved magnification and minor grid changes.
 | Grid Illumination | Toggled (Red) | Enabled (Green) |
 
 ## Grid
-TODO
+### Day
+<img src="https://github.com/user-attachments/assets/4775dbc0-7eef-4207-9e87-a3606d03d1c3" alt="BPK-2-42" width="512" height="512"/>
+
+<br>Dimensions:<br><br>
+<img src="https://github.com/user-attachments/assets/00e17fc2-d07c-4400-9fc0-38d61ec647af" alt="BPK-2-42 Dimensions" width="512" height="512"/>
+
+### NV
+Same as 1-42, NV grid is subset of day grid:
+<img src="https://github.com/user-attachments/assets/75c593ee-78ca-42d6-8004-4e30311ddf75" alt="BPK-2-42 NV" width="512" height="512"/>
+
+<br>Dimensions:<br><br>
+<img src="https://github.com/user-attachments/assets/9a2bfdf0-a9c3-448b-a5b6-2343dd1ff679" alt="BPK-2-42 NV Dimensions" width="512" height="512"/>
 
 ## Usage
 ### Day Grid
