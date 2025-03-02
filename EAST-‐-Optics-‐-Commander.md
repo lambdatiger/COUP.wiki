@@ -85,20 +85,54 @@ Scale interval on angle grid remained the same - 4 milliradian between neighbori
 As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate the area on darker nights and to spot tank-sized targets over 400 meters away.
 
 
-# 1PZ-3
-2A42 commander's AA/backup optics.
+# 1PZ-3 (1ПЗ-3)
+2A42 commander's AA/backup optics specific to BMP-2/3 turret.
 
 ## Specifications
-TODO
+| Type | Day |
+| ---- | --- |
+| Magnification | 1.2x, 4x |
+| FOV | 49*, 14* |
 
 ## Grid
-TODO
+### Day (1.2x)
+<img src="https://github.com/user-attachments/assets/d837edbc-89ce-4ad7-a722-492fe4087397" alt="1PZ-3 1.2x" width="512" height="512"/>
+
+### Day (4x)
+<img src="https://github.com/user-attachments/assets/50425e42-7c03-4e67-9fae-92049635f783" alt="1PZ-3 4x" width="512" height="512"/>
 
 ## Usage
-TODO
+## Day Grid
+Day grid is similar to [BPK 1-42 grid](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#bpk-1-42) with the exclusion of rangefinder and addition of concentric circles to be used to lead air targets; hence it's purpose as AA sight.
+<br>
+<br>
+1.2x magnification variant of the grid contains vertical and horizontal lines forming a reticle, three ranging subgrids on flanks of the reticle, six vertical angle correction lines just under the reticle center, set of 3 concentric circles, and one horizontal divider line (separate from reticle line) interrupted by innermost concentric circle.
+<br>4x magnification variant of the grid is simply an enlarged subset of 1.2x grid, and contains the same elements except 2 outer concentric circles.
+<br>
+<br>
+Reticle consists of one static vertical line, and one moving horizontal line; intersection of these lines indicates the point of aim.
+<br>Similarly to BPK 1-42, moving line is used to adjust gun's zero to one of preset distances indicated on ranging subgrid for used weapon and ammo combination.
+<br>
+<br>
+Ranging subgrids are featured for following weapons:
+- 2A42 AP (БР, "armor piercing") shot, first to the left of the reticle; ranging from 0 to 2000 meters.
+- 2A42 HE (ОФЗ, "fragmentation high explosive") shot, second to the left of the reticle; ranging from 0 to 4000 meters.
+- Coaxial PK machinegun (ПКТ, "Machinegun, Kalashnikov, Tank"), located to the right of the reticle; ranging from 0 to 2000 meters.
+<br>
+Angle correction lines are intended to be used to lead moving ground targets; they are placed in intervals of 5 milliradians between each other.
+<br>
+<br>
+Concentric circles are similarly intended to be used to lead moving air targets; from inner to outer circle, they indicate lead required for air targets moving at 50, 150 and 250 meters per second respectively.
+<br>
+<br>
+Intersection of horizontal divider line and vertical reticle line is used to indicate geometric center of the sight; horizontal divider line is interrupted by 50 m/s air target lead circle with single horizontal dash inside indicating it's position.
 
-## Features
-TODO
+## Additional Features
+### Adjustable Grid
+Grid is required to be adjusted mechanically to zero the weapon.
+
+### Illumination
+Day grid can be illuminated for use in low visibility conditions.
 
 ## Notes
 Seems to have remained the same in-between revisions of BMP-2.
