@@ -89,10 +89,10 @@ As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate th
 2A42 commander's AA/backup optics specific to BMP-2/3 turret.
 
 ## Specifications
-| Type | Day |
-| ---- | --- |
-| Magnification | 1.2x, 4x |
-| FOV | 49*, 14* |
+| Type | Day (1.2x) | Day (4x) |
+| ---- | ---------- | -------- |
+| Magnification | 1.2x | 4x |
+| FOV | 49* | 14* |
 
 ## Grid
 ### Day (1.2x)
