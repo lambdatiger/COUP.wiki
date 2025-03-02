@@ -369,6 +369,9 @@ Day grid can be illuminated for use in low visibility conditions.
 
 ## Notes
 Standard optics for all early KPVT cupola-type turrets up until BTR-80.
+<br>Revisions since 1989 and later seem to have slightly changed angle correction grid to have every odd line half as tall as it's neighbor in order to improve grid readability, as seen here:
+<br>![image](https://github.com/user-attachments/assets/1af806b3-30fc-4acb-8044-c77478d71f8c)
+
 
 # PP-61B
 Simplified PP-61AM for PKT-only cupola turrets.
