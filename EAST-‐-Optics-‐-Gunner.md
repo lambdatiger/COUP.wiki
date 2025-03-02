@@ -359,6 +359,46 @@ TODO
 ## Notes
 TODO
 
+# PP-61AM
+Early KPVT/PKT turret optics.
+
+## Specifications
+| Property / Channel | Day |
+| ---- | --- |
+| Magnification | 2.6x |
+| FOV | 23* |
+| Grid Illumination | Toggled (Orange Yellow) |
+
+## Grid
+### Day
+<img src="https://github.com/user-attachments/assets/3ee8f369-b062-43bd-9c06-4f43a1763524" alt="PP-61AM" width="512" height="512"/>
+
+## Usage
+### Day Grid
+Day grid is pretty simple and consists of three primary elements - chevron reticle, angle correction grid flanking the reticle, and KPVT+PKT ranging grids.
+<br>
+<br>
+Top of the chevron represents zero for both KPVT and PKT machineguns; distance between top of the vertical line forming the ranging grid and top of the chevron is fixed at 2 milliradians, allowing gunner to calculate distance to the target if it's height is known.
+<br>See [here](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Commander#angle-grid) for an example problem and solution.
+<br>
+<br>
+Angle correction grid is intended to be used to lead moving targets; distance between neighboring lines is set as 2 milliradians, hence the grid can also be leveraged to calculate distance to the target with known width.
+<br>
+<br>
+Finally, ranging grid is featured for both KPVT HMG and PKT MG carried in the turret.
+<br>Subgrid on the left is intended to be used with both standard KPVT ammo types, and ranges from 400 to 2000 meters; intervals between neighboring horizontal lines denote 200-meter distance increments.
+<br>Subgrid on the right is intended to be used with coaxial PKT MG, and ranges from 300 to 1500 meters; first horizontal line denotes 300 meters, last - 1500, and the rest are placed in intervals marking 200-meter distance increments. 
+<br>
+<br>Aiming point for the gunner is, intuitively, the intersection of horizontal line denoting desired distance for chosen weapon and vertical line forming grid center.
+
+## Features
+### Illumination
+Day grid can be illuminated for use in low visibility conditions.
+
+## Notes
+Standard optics for all early KPVT cupola-type turrets up until BTR-80.
+
+
 # TShK-66
 
 ## Specifications
