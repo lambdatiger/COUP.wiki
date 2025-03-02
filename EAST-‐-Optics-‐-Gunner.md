@@ -161,26 +161,6 @@ TODO
 ## Features
 TODO
 
-
-# 1PZ-3
-2A42 commander's AA/backup optics.
-
-## Specifications
-TODO
-
-## Grid
-TODO
-
-## Usage
-TODO
-
-## Features
-TODO
-
-## Notes
-Seems to have remained the same in-between revisions of BMP-2.
-<br>While it wouldn't make a lot of sense to add this as a separate available turret optics mode, maybe it would be beneficial to force operator into it if manual fire gets enabled - IRL commander would slide TKN-3 block out of the way to use 1PZ-2 and fire the cannon.
-
 # 1PZ-9
 
 ## Specifications
