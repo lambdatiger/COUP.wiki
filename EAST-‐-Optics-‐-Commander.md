@@ -84,3 +84,22 @@ Scale interval on angle grid remained the same - 4 milliradian between neighbori
 ## Notes
 As it's predecessor TKN-1, TKN-3 NV mode relies on IR spotlight to illuminate the area on darker nights and to spot tank-sized targets over 400 meters away.
 
+
+# 1PZ-3
+2A42 commander's AA/backup optics.
+
+## Specifications
+TODO
+
+## Grid
+TODO
+
+## Usage
+TODO
+
+## Features
+TODO
+
+## Notes
+Seems to have remained the same in-between revisions of BMP-2.
+<br>While it wouldn't make a lot of sense to add this as a separate available turret optics mode, maybe it would be beneficial to force operator into it if manual fire gets enabled - IRL commander would slide TKN-3 block out of the way to use 1PZ-3 and fire the cannon.
