@@ -369,9 +369,17 @@ Day grid can be illuminated for use in low visibility conditions.
 
 ## Notes
 Standard optics for all early KPVT cupola-type turrets up until BTR-80.
-<br>Revisions since 1989 and later seem to have slightly changed angle correction grid to have every odd line half as tall as it's neighbor in order to improve grid readability, as seen here:
-<br>![image](https://github.com/user-attachments/assets/1af806b3-30fc-4acb-8044-c77478d71f8c)
 
+### Production changes
+#### Early types
+Early BRDM-2s have had PP-61A installed, which compared to 61AM depicted here had a slightly different reticle section:
+<br>![image](https://github.com/user-attachments/assets/641bf09c-b4f1-4a10-99c7-20e292897f00)
+<br>Otherwise it seemed to be generally similar to 61AM; all manuals since 1978 mention 61AM as only optics installed in KPVT turret.
+
+### Late types
+Sometime between 1988 and 1989 BRDMs started to receive 61AM revision with slightly changed angle correction grid - with every odd line being half as tall as it's neighbor in order to improve grid readability, as seen here:
+<br>![image](https://github.com/user-attachments/assets/1af806b3-30fc-4acb-8044-c77478d71f8c)
+<br>I could not find any sources on how large the series were, and whether this was applied for 61AMs intended for BTRs.
 
 # PP-61B
 Simplified PP-61AM for PKT-only cupola turrets.
