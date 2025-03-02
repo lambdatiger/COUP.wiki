@@ -111,7 +111,9 @@ Day grid is similar to [BPK 1-42 grid](https://github.com/lambdatiger/COUP/wiki/
 <br>
 <br>
 Reticle consists of one static vertical line, and one moving horizontal line; intersection of these lines indicates the point of aim.
-<br>Similarly to BPK 1-42, moving line is used to adjust gun's zero to one of preset distances indicated on ranging subgrid for used weapon and ammo combination.
+<br>Similarly to BPK 1-42, moving line is used to adjust gun's zero to one of preset distances indicated on ranging subgrid for used weapon and ammo combination, as seen here:
+<br><img src="https://github.com/user-attachments/assets/e2861c10-1c14-4fdf-849d-b97a16d384c0" alt="1PZ-3 4x Zeroed" width="512" height="512"/>
+<br>In this particular example, scope is zeroed to 3200 meters on HE and 1600 meters on PKT grids respectively.
 <br>
 <br>
 Ranging subgrids are featured for following weapons:
