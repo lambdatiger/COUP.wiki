@@ -331,34 +331,6 @@ TODO
 ## Notes
 TODO
 
-# PP-61B
-
-## Specifications
-TODO
-
-## Grid
-TODO
-
-## Features
-TODO
-
-## Notes
-TODO
-
-# PP-61A
-
-## Specifications
-TODO
-
-## Grid
-TODO
-
-## Features
-TODO
-
-## Notes
-TODO
-
 # PP-61AM
 Early KPVT/PKT turret optics.
 
@@ -391,13 +363,37 @@ Finally, ranging grid is featured for both KPVT HMG and PKT MG carried in the tu
 <br>
 <br>Aiming point for the gunner is, intuitively, the intersection of horizontal line denoting desired distance for chosen weapon and vertical line forming grid center.
 
-## Features
+## Additional Features
 ### Illumination
 Day grid can be illuminated for use in low visibility conditions.
 
 ## Notes
 Standard optics for all early KPVT cupola-type turrets up until BTR-80.
 
+# PP-61B
+Simplified PP-61AM for PKT-only cupola turrets.
+
+## Specifications
+| Property / Channel | Day |
+| ---- | --- |
+| Magnification | 2.6x |
+| FOV | 23* |
+| Grid Illumination | Toggled (Orange Yellow) |
+
+## Grid
+### Day
+<img src="https://github.com/user-attachments/assets/c987e26a-2962-48bc-94f3-9d0e6df9df51" alt="PP-61B" width="512" height="512"/>
+
+## Usage
+### Day Grid
+Same as [PP-61AM](https://github.com/lambdatiger/COUP/wiki/EAST-%E2%80%90-Optics-%E2%80%90-Gunner#day-grid-4), with the exception that KPTV ranging grid is excluded.
+
+## Additional Features
+### Illumination
+Day grid can be illuminated for use in low visibility conditions.
+
+## Notes
+Intended for MT-LB cupola turrets.
 
 # TShK-66
 
